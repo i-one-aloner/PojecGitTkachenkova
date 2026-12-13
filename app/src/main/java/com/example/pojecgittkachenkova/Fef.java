@@ -11,4 +11,12 @@ public class Fef {
     public int getCounter() {
         return counter;
     }
+
+    public void increase() {
+
+    }
+
+    public void reset() {
+
+    }
 }
