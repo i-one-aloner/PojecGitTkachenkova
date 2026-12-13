@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PojecGitTkachenkova</string>
+    <string name="hello">Привет! Это проект для практической работы по Git.</string>
+    <string name="btn_fef">Проверить класс Fef</string>
+</resources>
