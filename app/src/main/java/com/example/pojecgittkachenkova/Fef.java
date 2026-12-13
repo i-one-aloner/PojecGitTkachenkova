@@ -13,10 +13,10 @@ public class Fef {
     }
 
     public void increase() {
-
+        counter = counter + 1;
     }
 
     public void reset() {
-
+        counter = 0;
     }
 }
