@@ -21,6 +21,7 @@ public class Fef {
     }
 
     public String interact() {
-        return "Fef работает";
+        increase();
+        return "Fef работает, счётчик = " + counter;
     }
 }
