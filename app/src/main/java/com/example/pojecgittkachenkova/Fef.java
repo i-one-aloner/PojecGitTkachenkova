@@ -19,4 +19,9 @@ public class Fef {
     public void reset() {
         counter = 0;
     }
+
+    public String interact() {
+        increase();
+        return "Fef, счётчик = " + counter;
+    }
 }
