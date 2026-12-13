@@ -9,14 +9,18 @@ import android.widget.TextView;
 public class MainActivity extends AppCompatActivity {
 
     private TextView tvResult;
+    private Helper helper;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
+        helper = new Helper();
         tvResult = findViewById(R.id.tvResult);
         Button btnFef = findViewById(R.id.btnFef);
+
+        tvResult.setText(helper.getInfo());
 
         btnFef.setOnClickListener(new View.OnClickListener() {
             @Override
